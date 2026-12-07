@@ -20,7 +20,7 @@ Erfahren Sie, wie Sie in [!DNL Adobe Journey Optimizer B2B Edition] Einkaufsgrup
 
 Dieses Tutorial richtet sich an Marketing-Fachleute und Administratoren, die Zielgruppen-Accounts mit den richtigen Stakeholdern verbinden und Lücken in der Abdeckung von Käufergruppen identifizieren möchten.
 
->[!VIDEO](https://video.tv.adobe.com/v/3509254/?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3509271/?captions=ger&learn=on)
 
 >[!NOTE]
 >
