@@ -41,4 +41,4 @@ Im aufgezeichneten Beispiel enthält die Zielgruppe _Alle Konten_ 39 Konten. Wir
 
 Die Beispielgruppe hat zwei Entscheidungsträger, aber keinen Influencer oder Praktiker. Bei drei gleich beitragenden Rollen und einem Standardschwellenwert von einem Mitglied pro Rolle liegt der Vollständigkeitswert bei etwa 33 %. Wenn Sie einen weiteren Entscheidungsträger hinzufügen, werden die fehlenden Rollen nicht besetzt. Um den erforderlichen Umfang zu ermitteln, überprüfen Sie die Einstellungen zur Vollständigkeit der Vorlage.
 
-Weitere Informationen finden Sie unter [_Gruppen kaufen_](https://experienceleague.adobe.com/en/docs/journey-optimizer-b2b/user/accounts/buying-groups/buying-groups-overview) im Benutzerhandbuch.
+Weitere Informationen finden Sie unter [_Gruppen kaufen_](https://experienceleague.adobe.com/de/docs/journey-optimizer-b2b/user/accounts/buying-groups/buying-groups-overview) im Benutzerhandbuch.

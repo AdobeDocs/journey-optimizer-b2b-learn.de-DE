@@ -47,4 +47,4 @@ In den Journey-Beispielen leitet eine Aufspaltungsbedingung für **Luma Secure**
 
 Das Ereignisbeispiel gibt _Luma Secure_ und _Vorherige Phase: Awareness_ an, zeigt jedoch keine _Neue Phase_-Einschränkung an. Es ist nicht auf einen Übergang von der Bewusstseinsbildung zur Absicht beschränkt. Fügen Sie nur die Einschränkungen hinzu, die Ihr Szenario erfordert, und kopieren Sie kein abgelaufenes Demonstrationsdatum.
 
-Weitere Informationen finden Sie unter [_Gruppen-Stadien kaufen_](https://experienceleague.adobe.com/en/docs/journey-optimizer-b2b/user/accounts/buying-groups/buying-group-stages) im Benutzerhandbuch.
+Weitere Informationen finden Sie unter [_Gruppen-Stadien kaufen_](https://experienceleague.adobe.com/de/docs/journey-optimizer-b2b/user/accounts/buying-groups/buying-group-stages) im Benutzerhandbuch.
